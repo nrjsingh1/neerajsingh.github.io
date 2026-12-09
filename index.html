@@ -3,7 +3,14 @@
 <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Neeraj Singh</title>
+    <title>Neeraj Kumar Singh</title>
+        <meta name="description" content="Neeraj Kumar Singh: backend engineer with 9 years in Java, Spring Boot, Kafka, Spark and AWS, now building applied AI systems. MS Computer Science, Montclair State University (May 2027)." />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Neeraj Kumar Singh: Backend Engineer → Applied AI" />
+        <meta property="og:description" content="9 years of production backend and data engineering (Java, Kafka, Spark, AWS); MS Computer Science, Montclair State University (May 2027)." />
+        <meta property="og:url" content="https://nrjsingh1.github.io/" />
+        <meta property="og:image" content="https://nrjsingh1.github.io/assets/profile.jpg" />
+        <meta name="twitter:card" content="summary" />
         <link rel="icon" type="image/jpeg" href="assets/profile.jpg" />
         <link rel="apple-touch-icon" href="assets/profile.jpg" />
         <link rel="stylesheet" href="css/style.css" />
@@ -29,7 +36,9 @@
                                     </div>
                                     <div class="profile-info">
                                         <h1>Neeraj Kumar Singh</h1>
-                                        <p>Experienced Software Engineer</p>
+                                        <p class="role">Senior Software Engineer</p>
+                                        <p class="tagline">9 yrs · Backend to Applied AI</p>
+                                        <p class="tagline">MS CS, Montclair State '27</p>
                                         <div class="contact-list">
                                             <!-- <div class="contact-item"><i class="fas fa-envelope"></i> <strong>School:</strong> <a href="mailto:singhn23@montclair.edu">singhn23@montclair.edu</a></div> -->
                                             <div class="contact-item"><i class="fas fa-envelope"></i> 
@@ -48,6 +57,7 @@
                     <a class="nav-link active" href="#about">About</a>
                     <a class="nav-link" href="#skills">Skills</a>
                     <a class="nav-link" href="#experience">Work Experience</a>
+                    <a class="nav-link" href="#projects">Projects</a>
                     <a class="nav-link" href="#education">Education</a>
                 </nav>
                 
@@ -58,19 +68,22 @@
                         <section id="about" class="section">
                             <h2>About</h2>
                             <p>
-                                Experienced software engineer with 9 years of strong background in building scalable distributed systems, event-driven architectures, and cloud-native applications. Passionate about data-intensive backends, reliability, and clean, pragmatic engineering.
+                                Backend and data engineer with 9 years of experience at Here Technologies, Cisco and Verizon, most recently building Kafka and Spark pipelines and Spring Boot services at Here.
                             </p>
                             <p>
-                                Currently pursuing a Masters in Computer Science from Montclair State University, New Jersey, USA.
+                                MS candidate in Computer Science at Montclair State University (GPA 3.88, May 2027), with coursework in machine learning, generative AI and big data and research on RAG-based vulnerability remediation. Looking for applied AI, ML platform or backend engineering roles where production-scale systems experience matters.
                             </p>
                         </section>
 
                         <section id="skills" class="section">
                             <h2>Skills</h2>
                             <ul class="chip-list">
-                                <li>Java</li><li>Spring</li><li>PostgreSQL</li><li>Hibernate</li><li>Kafka</li><li>Spark</li>
-                                <li>Web Development</li><li>REST</li><li>Microservices</li><li>Kubernetes</li><li>AWS</li>
-                                <li>Git</li><li>Jenkins</li><li>Maven</li><li>Jira</li><li>Agile</li>
+                                <li>Java</li><li>Python</li><li>SQL</li><li>Spring Boot</li><li>Hibernate</li><li>REST</li><li>Microservices</li>
+                                <li>Kafka</li><li>Spark</li><li>PostgreSQL</li><li>MySQL</li>
+                                <li>AWS (EMR, S3, CloudWatch)</li><li>Kubernetes</li><li>Docker</li><li>GitLab CI/CD</li><li>Jenkins</li><li>Maven</li><li>Git</li>
+                                <li>Splunk</li><li>Grafana</li><li>Selenium</li>
+                                <li>PyTorch</li><li>scikit-learn</li><li>XGBoost</li><li>pandas</li><li>RAG (ChromaDB)</li><li>Gemini API</li><li>MCP</li>
+                                <li>Angular</li><li>Agile</li><li>Jira</li>
                             </ul>
                         </section>
 
@@ -85,26 +98,17 @@
                                     <div class="timeline-content">
                                         <h3>Senior Software Engineer</h3>
                                         <h4 class="company">Here Technologies, Bengaluru</h4>
-                                        <div class="project-section">
-                                            <h5>Spark Based Road Attribute Automation</h5>
-                                            <ul>
-                                                <li>Migrated road attribute automation from an event-stream system to a Spark-based batch processing job.</li>
-                                                <li>Reduced processing time from 24+ hours to ~4 hours using Spark's MapReduce and AWS EMR clusters.</li>
-                                                <li>Integrated the batch job into a DAG execution plan coordinating upstream/downstream processes.</li>
-                                                <li>Delivered multiple attributes across phased releases; investigated and resolved UAT/production issues with Spark and CloudWatch logs.</li>
-                                                <li>Utilized AWS S3 for input/output data storage.</li>
-                                            </ul>
-                                        </div>
-                                        <div class="project-section">
-                                            <h5>Event Stream-Based Processing</h5>
-                                            <ul>
-                                                <li>Developed an event-driven streaming application with Java, Spring Boot, PostgreSQL, and Apache Kafka.</li>
-                                                <li>Implemented a blocking queue mechanism and RDBMS for intermediate persistence.</li>
-                                                <li>Designed workflows to handle events sequentially and publish processed data to downstream consumers.</li>
-                                                <li>Deployed on Kubernetes for load balancing and scaling; built CI/CD with GitLab.</li>
-                                                <li>Leveraged Splunk for log analysis and troubleshooting.</li>
-                                            </ul>
-                                        </div>
+                                        <p>Member of a 20-person engineering team.</p>
+                                        <ul>
+                                            <li>Cut road-attribute batch runtime 83% (24 hours to 4 hours) by migrating an event-stream application to a Spark batch job using a distributed MapReduce structure on AWS EMR clusters.</li>
+                                            <li>Integrated the batch job into the DAG execution plan, coordinating it with upstream and downstream pipeline processes; delivered multiple attributes across phased releases.</li>
+                                            <li>Designed and maintained an event-driven streaming application in Java, Spring Boot, PostgreSQL and Apache Kafka processing 2 to 5 million events per day, publishing processed data to downstream consumers.</li>
+                                            <li>Built sequential event-processing workflows with a blocking-queue buffer and RDBMS persistence for reliable downstream delivery.</li>
+                                            <li>Deployed services on Kubernetes for load balancing and scaling, and built CI/CD pipelines with GitLab.</li>
+                                            <li>Used AWS S3 for input and output data storage; investigated and resolved UAT and production issues with Spark and CloudWatch logs.</li>
+                                            <li>Monitored pipeline health with Splunk log analysis and Grafana real-time dashboards, with automated failure alerts to speed up incident response.</li>
+                                            <li>Mentored 3 to 4 new engineers on the platform's domain knowledge and system architecture, speeding up onboarding.</li>
+                                        </ul>
                                     </div>
                                 </article>
 
@@ -115,14 +119,15 @@
                                     <div class="timeline-date">Feb 2020 – Sept 2021</div>
                                     <div class="timeline-content">
                                         <h3>Software Engineer II</h3>
-                                        <h4 class="company">Cisco India, Chennai</h4>
+                                        <h4 class="company">Cisco, Chennai, India</h4>
                                         <div class="project-section">
                                             <h5>Cisco Cloud Calling</h5>
                                             <ul>
-                                                <li>Designed and implemented RESTful and SOAP APIs using Spring Boot and PostgreSQL.</li>
-                                                <li>Integrated REST clients with an Angular-based frontend for seamless communication.</li>
-                                                <li>Developed Spring-based authentication service; automated UI tests with Selenium.</li>
-                                                <li>Built CI/CD pipelines via Jenkins; upgraded Spring Boot 1.5.9 → 2.3.3.</li>
+                                                <li>Designed and implemented REST and SOAP APIs with Spring Boot and PostgreSQL, delivering backend services for Cisco Cloud Calling.</li>
+                                                <li>Developed a Spring-based authentication service to improve security and user management across the platform.</li>
+                                                <li>Upgraded a production service from Spring Boot 1.5.9 to 2.3.3 and built CI/CD pipelines with Jenkins.</li>
+                                                <li>Integrated REST clients with an Angular front end for reliable communication between backend and UI.</li>
+                                                <li>Automated UI testing with Selenium, improving reliability and reducing manual testing effort.</li>
                                             </ul>
                                         </div>
                                     </div>
@@ -135,50 +140,147 @@
                                     <div class="timeline-date">July 2016 – Feb 2020</div>
                                     <div class="timeline-content">
                                         <h3>Software Engineer</h3>
-                                        <h4 class="company">Verizon India, Chennai</h4>
+                                        <h4 class="company">Verizon, Chennai, India</h4>
                                         <div class="project-section">
-                                            <h5>Analyst System Developer (July 2019 – Feb 2020)</h5>
+                                            <h5>MTS-2 Analyst System Engineer (July 2019 – Feb 2020)</h5>
                                             <ul>
-                                                <li>Worked on backend of a SaaS Conversation Manager tool using Java, PostgreSQL, REST services.</li>
+                                                <li>Designed backend conversation flows for a SaaS Conversation Manager product using Java, PostgreSQL and REST services.</li>
                                             </ul>
                                         </div>
                                         <div class="project-section">
-                                            <h5>Software Engineer Developer (July 2016 – July 2019)</h5>
+                                            <h5>Software Engineer (July 2016 – July 2019)</h5>
                                             <ul>
-                                                <li>Java developer on Voice portal (IVR) using VXML (Voice XML) and Nuance grammars.</li>
-                                                <li>Built AngularJS metrics dashboard for real-time call volumes.</li>
-                                                <li>Created Java-based security vulnerability finder to mask CPNI-sensitive data in logs.</li>
-                                                <li>Developed Verizon Store Locator web app using PHP, CSS, HTML, Google Maps API.</li>
+                                                <li>Built a Java log-scanning tool that detected CPNI-sensitive customer data and masked it before transmission to third parties.</li>
+                                                <li>Built a real-time Voice Portal metrics dashboard in AngularJS showing call volumes across transaction types.</li>
+                                                <li>Developed menu and DTMF-based IVR self-service call flows with VXML and Nuance grammars, reducing call misdirects.</li>
                                             </ul>
                                         </div>
                                     </div>
                                 </article>
                                 
-                                <!-- CUSAT Internship -->
+                            </div>
+                        </section>
+
+                        <section id="projects" class="section">
+                            <h2>Projects</h2>
+                            <div class="timeline">
                                 <article class="timeline-item">
                                     <div class="timeline-marker">
                                         <div class="timeline-dot"></div>
                                     </div>
-                                    <div class="timeline-date">July 2015 – April 2016</div>
+                                    <div class="timeline-date">Fall 2026</div>
                                     <div class="timeline-content">
-                                        <h3>Internship</h3>
-                                        <h4 class="company">Computer Science Department, CUSAT (Kochi)</h4>
-                                        <div class="project-section">
-                                            <h5>Computer Aided Process Planning, HMT Kochi</h5>
-                                            <ul>
-                                                <li>Built a Python tool to read CAD drawings of machine tools using the dxfgrabber library.</li>
-                                                <li>Modeled shape-to-process mappings in an RDBMS and generated manufacturing process sequences.</li>
-                                                <li>Collaborated with Hindustan Machine Tools (HMT), Kochi, to validate CAD-driven workflows.</li>
-                                            </ul>
-                                        </div>
-                                        <div class="project-section">
-                                            <h5>College Website, School of Engineering, Kochi</h5>
-                                            <ul>
-                                                <li>Developed the official college website <a href="https://soe.cusat.ac.in" target="_blank" rel="noopener">soe.cusat.ac.in</a> using PHP, HTML, CSS, jQuery, MySQL, and Apache Tomcat.</li>
-                                                <li>Implemented modules for publishing events, news, and updates by admins.</li>
-                                                <li>Created professor profile pages with publications and research; added login and authentication.</li>
-                                            </ul>
-                                        </div>
+                                        <h3>Evaluating RAG for Vulnerability Remediation in Spring Boot</h3>
+                                        <h4 class="company">Research · Research Methods in Computing</h4>
+                                        <ul>
+                                            <li>Designed an executable benchmark: 40 injected vulnerabilities across 8 CWE types in a Spring Boot microservices app, plus 10 vulnerable-dependency cases, each checked by security and functional tests in Docker.</li>
+                                            <li>Designed the experiments and directed the build (with Claude Code) of a Python pipeline: Semgrep and Gemini detection, retrieval-augmented repair over OWASP/CWE guidance and real fixes in ChromaDB, a test-feedback loop and a local Ollama model.</li>
+                                            <li>LLM detection found 96–98% of the vulnerabilities vs. 45% for Semgrep; end to end the pipeline fixed 83% vs. 34% for a scanner baseline (p &lt; 10<sup>−5</sup>). Retrieval gave no significant repair gain, reported as a null result with a pre-registered follow-up.</li>
+                                        </ul>
+                                        <p class="repo-link"><i class="fab fa-github"></i> <a href="https://github.com/nrjsingh1/spring-remediate" target="_blank" rel="noopener">spring-remediate</a></p>
+                                    </div>
+                                </article>
+                                <article class="timeline-item">
+                                    <div class="timeline-marker">
+                                        <div class="timeline-dot"></div>
+                                    </div>
+                                    <div class="timeline-date">Dec 2026</div>
+                                    <div class="timeline-content">
+                                        <h3>Flights Data Analyst: Local Text-to-SQL Agent</h3>
+                                        <h4 class="company">Generative AI course · team of 2 · built with Claude Code</h4>
+                                        <ul>
+                                            <li>Built a local text-to-SQL agent (Qwen3-4B on Ollama) that turns plain-English questions into read-only SQL over a 13-table, 7-million-row SQLite database of 2025 US flights, fixes its own SQL errors and explains the result; Streamlit demo, 28 unit tests.</li>
+                                            <li>Compared zero-shot, few-shot and RAG prompting (nomic-embed-text retrieval) on a 52-question benchmark: RAG reached 84.6% execution accuracy vs. 63.5% zero-shot, and multi-table join accuracy rose from 31.6% to 89.5%.</li>
+                                        </ul>
+                                        <p class="repo-link"><i class="fab fa-github"></i> <a href="https://github.com/nrjsingh1/csit559-flights-text-to-sql" target="_blank" rel="noopener">csit559-flights-text-to-sql</a></p>
+                                    </div>
+                                </article>
+                                <article class="timeline-item">
+                                    <div class="timeline-marker">
+                                        <div class="timeline-dot"></div>
+                                    </div>
+                                    <div class="timeline-date">Oct – Nov 2026</div>
+                                    <div class="timeline-content">
+                                        <h3>Provenance Guard</h3>
+                                        <h4 class="company">CodePath AI201 capstone · built with Claude Code</h4>
+                                        <ul>
+                                            <li>Python (Flask) service that estimates whether text is AI-written from a GPT-2 predictability score and a style score, with an appeal endpoint, rate limiting and an audit log.</li>
+                                            <li>I chose the acceptance criteria and reviewed the results: 56 attacks tested (20 broke), AI threshold raised to 0.80 and re-measured.</li>
+                                        </ul>
+                                        <p class="repo-link"><i class="fab fa-github"></i> <a href="https://github.com/nrjsingh1/ai201-project4-provenance-guard-starter-v2026" target="_blank" rel="noopener">ai201-project4-provenance-guard-starter-v2026</a></p>
+                                    </div>
+                                </article>
+                                <article class="timeline-item">
+                                    <div class="timeline-marker">
+                                        <div class="timeline-dot"></div>
+                                    </div>
+                                    <div class="timeline-date">Oct 2026</div>
+                                    <div class="timeline-content">
+                                        <h3>TakeMeter</h3>
+                                        <h4 class="company">CodePath AI201 · built with Claude Code</h4>
+                                        <ul>
+                                            <li>Fine-tuned DistilBERT to classify Hacker News comments as experience, evidence or opinion.</li>
+                                            <li>The first run predicted “opinion” for everything (macro F1 0.26); I diagnosed training as stopped too early, and with 10 epochs macro F1 reached 0.50–0.57 across three seeds, above the 0.39 zero-shot baseline.</li>
+                                        </ul>
+                                        <p class="repo-link"><i class="fab fa-github"></i> <a href="https://github.com/nrjsingh1/ai201-project3-takemeter-starter-v2026" target="_blank" rel="noopener">ai201-project3-takemeter-starter-v2026</a></p>
+                                    </div>
+                                </article>
+                                <article class="timeline-item">
+                                    <div class="timeline-marker">
+                                        <div class="timeline-dot"></div>
+                                    </div>
+                                    <div class="timeline-date">Oct 2026</div>
+                                    <div class="timeline-content">
+                                        <h3>VAE, GAN and Diffusion on Fashion-MNIST</h3>
+                                        <h4 class="company">Generative AI course</h4>
+                                        <ul>
+                                            <li>Implemented and compared a VAE, a GAN and a DDPM diffusion model in PyTorch, scored with a custom CNN evaluator.</li>
+                                            <li>The GAN scored best on quality and coverage (cFID 0.98 vs. 18.3 for diffusion and 32.8 for the VAE); the VAE sampled fastest (about 60,000 images/sec vs. 25).</li>
+                                        </ul>
+                                        <p class="repo-link"><i class="fab fa-github"></i> <a href="https://github.com/nrjsingh1/Generative-Trilemma-VAE-GAN-and-Diffusion-on-Fashion-MNIST" target="_blank" rel="noopener">Generative-Trilemma-VAE-GAN-and-Diffusion-on-Fashion-MNIST</a></p>
+                                    </div>
+                                </article>
+                                <article class="timeline-item">
+                                    <div class="timeline-marker">
+                                        <div class="timeline-dot"></div>
+                                    </div>
+                                    <div class="timeline-date">Sep 2026</div>
+                                    <div class="timeline-content">
+                                        <h3>Unofficial Guide (RAG)</h3>
+                                        <h4 class="company">CodePath AI201</h4>
+                                        <ul>
+                                            <li>Retrieval-augmented generation on ChromaDB and the Gemini API over a campus-life corpus.</li>
+                                            <li>Wrote a paragraph and sentence-boundary chunker, a relevance gate and a five-criteria evaluation scorer (starter code was provided).</li>
+                                        </ul>
+                                        <p class="repo-link"><i class="fab fa-github"></i> <a href="https://github.com/nrjsingh1/ai201-project1-unofficial-guide-starter-v2026" target="_blank" rel="noopener">ai201-project1-unofficial-guide-starter-v2026</a></p>
+                                    </div>
+                                </article>
+                                <article class="timeline-item">
+                                    <div class="timeline-marker">
+                                        <div class="timeline-dot"></div>
+                                    </div>
+                                    <div class="timeline-date">May 2015 – Apr 2016</div>
+                                    <div class="timeline-content">
+                                        <h3>Computer Aided Process Planning</h3>
+                                        <h4 class="company">CUSAT internship with HMT Kochi</h4>
+                                        <ul>
+                                            <li>Python tool that reads CAD drawings of machine tools with dxfgrabber; an RDBMS maps basic shapes to planning steps and the tool generates the manufacturing process sequence.</li>
+                                        </ul>
+                                        <p class="repo-link"><i class="fab fa-github"></i> <a href="https://github.com/nrjsingh1/CAPP_system" target="_blank" rel="noopener">CAPP_system</a></p>
+                                    </div>
+                                </article>
+                                <article class="timeline-item">
+                                    <div class="timeline-marker">
+                                        <div class="timeline-dot"></div>
+                                    </div>
+                                    <div class="timeline-date">Nov 2014 – Apr 2015</div>
+                                    <div class="timeline-content">
+                                        <h3>College Website, School of Engineering, CUSAT</h3>
+                                        <h4 class="company">Mini project · maintained during the internship, May 2015 – Apr 2016</h4>
+                                        <ul>
+                                            <li>Official website (soe.cusat.ac.in) in PHP, HTML, CSS, jQuery, MySQL and Apache Tomcat: admin publishing of events and news, professor publication pages, login and authentication.</li>
+                                        </ul>
+                                        <p class="repo-link"><i class="fas fa-globe"></i> <a href="https://soe.cusat.ac.in" target="_blank" rel="noopener">soe.cusat.ac.in</a></p>
                                     </div>
                                 </article>
                             </div>
@@ -191,10 +293,11 @@
                             <div class="timeline-marker">
                                 <div class="timeline-dot"></div>
                             </div>
-                            <div class="timeline-date">2025 – 2027</div>
+                            <div class="timeline-date">Sept 2025 – May 2027 (expected)</div>
                             <div class="timeline-content">
-                                <h3>Montclair State University, New Jersey, USA</h3>
-                                <p>Masters in Computer Science</p>
+                                <h3>Montclair State University, Montclair, NJ</h3>
+                                <p>M.S. Computer Science · GPA 3.88/4.0</p>
+                                <p>Coursework: Machine Learning, Data Mining, Python for Data Science, Algorithms, Software Engineering, Computer Architecture; Fall 2026: Generative AI, Big Data, Research Methods in Computing.</p>
                             </div>
                         </article>
                         <article class="timeline-item">
@@ -204,17 +307,7 @@
                             <div class="timeline-date">2012 – 2016</div>
                             <div class="timeline-content">
                                 <h3>Cochin University of Science & Technology, Kochi</h3>
-                                <p>Bachelor of Technology, Computer Science Engineering</p>
-                            </div>
-                        </article>
-                        <article class="timeline-item">
-                            <div class="timeline-marker">
-                                <div class="timeline-dot"></div>
-                            </div>
-                            <div class="timeline-date">2009 – 2011</div>
-                            <div class="timeline-content">
-                                <h3>St Michael's High School, Patna, Bihar</h3>
-                                <p>AISSCE (12th), CBSE</p>
+                                <p>B.Tech, Computer Science Engineering</p>
                             </div>
                         </article>
                     </div>
@@ -223,7 +316,7 @@
                 <!-- Duplicate Skills section removed -->
 
                 <footer class="footer">
-                    <p>© 2025 Neeraj Singh</p>
+                    <p>© 2026 Neeraj Kumar Singh</p>
                 </footer>
             </main>
         </div>
@@ -234,20 +327,20 @@
             const navLinks = document.querySelectorAll('.side-nav .nav-link');
             const byId = (id) => Array.from(navLinks).find(a => a.getAttribute('href') === '#' + id);
 
-            const observer = new IntersectionObserver(
-                (entries) => {
-                    entries.forEach(entry => {
-                        const link = byId(entry.target.id);
-                        if (!link) return;
-                        if (entry.isIntersecting) {
-                            navLinks.forEach(a => a.classList.remove('active'));
-                            link.classList.add('active');
-                        }
-                    });
-                },
-                { root: null, rootMargin: '0px 0px -60% 0px', threshold: 0.2 }
-            );
-            sections.forEach(sec => observer.observe(sec));
+            // Active link = last section whose top has passed 35% of the viewport (works for tall sections too)
+            const setActive = () => {
+                let current = sections[0];
+                const line = window.innerHeight * 0.35;
+                sections.forEach(sec => { if (sec.getBoundingClientRect().top <= line) current = sec; });
+                if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) current = sections[sections.length - 1];
+                const link = current && byId(current.id);
+                if (!link) return;
+                navLinks.forEach(a => a.classList.remove('active'));
+                link.classList.add('active');
+            };
+            window.addEventListener('scroll', setActive, { passive: true });
+            window.addEventListener('resize', setActive);
+            setActive();
 
             // Timeline scroll highlighting
             const timelineItems = document.querySelectorAll('.timeline-item');

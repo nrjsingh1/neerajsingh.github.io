@@ -845,3 +845,10 @@ body.dark-mode .dark-mode-toggle i::before {
   }
 }
 /* (Legacy contact/footer styles removed) */
+.repo-link { margin: 6px 0 0; font-size: 0.9rem; }
+.repo-link i { margin-right: 4px; color: var(--muted); }
+.repo-link a { color: var(--primary); text-decoration: none; }
+.repo-link a:hover { text-decoration: underline; }
+/* Sidebar headline (2026-12-09) */
+.profile-info p.role { color: var(--text, inherit); font-weight: 600; font-size: .98rem; margin-top: 2px; white-space: nowrap; }
+.profile-info p.tagline { font-size: .85rem; line-height: 1.35; white-space: nowrap; }

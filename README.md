@@ -6,7 +6,7 @@ This is my personal portfolio website hosted on GitHub Pages. You can visit it a
 
 - Responsive design
 - Clean and modern UI
-- Sections for About, Projects, and Contact
+- Sections for About, Skills, Work Experience, Projects and Education
 - Social media links
 - Skills showcase
 
